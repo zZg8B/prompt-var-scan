@@ -1,0 +1,10 @@
+[project]
+name = 'prompt-var-scan'
+version = '0.1.0'
+description = 'Scan markdown prompts for template variables.'
+requires-python = '>=3.10'
+authors = [{ name = 'zZg8B' }]
+dependencies = []
+
+[project.scripts]
+pvars = 'src.pvars:main'
