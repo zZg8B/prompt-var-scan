@@ -1,0 +1,1 @@
+'''Prompt scanner package.'''
